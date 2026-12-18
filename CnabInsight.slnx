@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/CnabInsight.Api/CnabInsight.Api.csproj" />
+    <Project Path="src/CnabInsight.Application/CnabInsight.Application.csproj" />
+    <Project Path="src/CnabInsight.Domain/CnabInsight.Domain.csproj" />
+    <Project Path="src/CnabInsight.Infrastructure/CnabInsight.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/CnabInsight.IntegrationTests/CnabInsight.IntegrationTests.csproj" />
+    <Project Path="tests/CnabInsight.UnitTests/CnabInsight.UnitTests.csproj" />
+  </Folder>
+</Solution>
