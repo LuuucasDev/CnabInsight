@@ -178,5 +178,5 @@ MIT — see [LICENSE](LICENSE).
 ---
 
 <div align="center">
-Built by <a href="https://github.com/LuuucasDev">Lucas Alves</a> · Back-end engineer (C#/.NET, Python) with fintech experience in payments, PIX and CNAB
+Built by <a href="https://github.com/LuuucasDev">Lucas Alves</a> · Back-end engineer (C#/.NET, Python)
 </div>
